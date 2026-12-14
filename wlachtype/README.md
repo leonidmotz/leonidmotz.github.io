@@ -4,13 +4,33 @@ On-screen keyboard for Wallachian Cyrillic: superscript letters, diacritics and 
 
 ```
 index.html                           page markup only
-css/style.css                        styles (Noto Sans comes from Google Fonts)
+css/style.css                        styles
 js/app.js                            keyboard logic; builds the keys from the CSV
 data/keys.csv                        the keys: edit this to add, remove or reorder keys
-fonts/noto-sans-dotted-circle.woff2  the ◌ shown under combining marks on the keys
+fonts/noto-sans-400.woff2            Noto Sans regular (keys, labels)
+fonts/noto-sans-700.woff2            Noto Sans bold (the text field)
+fonts/OFL.txt                        the fonts' licence (SIL Open Font License)
 ```
 
-The tiny local font exists because Google's Noto Sans does not include the dotted circle (U+25CC).
+## Fonts
+
+Noto Sans is hosted here, one file per weight, instead of loading from Google Fonts.
+Google splits the font into separate files by script, so a superscript letter or titlo
+(Cyrillic Extended) and the letter under it (basic Cyrillic) came from different files,
+and the browser could not place the mark over the letter. In one file it can.
+
+The files are trimmed to Latin (with Romanian ș ț), all Cyrillic blocks, all combining
+marks (U+0300–036F, U+0483–0489, U+2DE0–2DFF, U+A66F–A67F) and the dotted circle ◌.
+A character outside that set falls back to another font. To rebuild them from the full
+Noto Sans TTFs (needs `pip install fonttools brotli`):
+
+```
+pyftsubset NotoSans-Bold.ttf --layout-features='*' --flavor=woff2 \
+  --unicodes="U+0020-007E,U+00A0-017F,U+0218-021B,U+02BC,U+02C6-02C7,U+02D8-02DD,U+0300-036F,U+0400-052F,U+1C80-1C8A,U+2010-2027,U+2030-203A,U+20AC,U+2116,U+2122,U+25CC,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F" \
+  --output-file=fonts/noto-sans-700.woff2
+```
+
+(the same with NotoSans-Regular.ttf for `noto-sans-400.woff2`)
 
 ## Editing the keys
 

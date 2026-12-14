@@ -1,7 +1,13 @@
 /* Noto Sans is loaded from Google Fonts in index.html */
 /* Dotted circle (◌, U+25CC) from Noto Sans, served locally because Google's Noto Sans subsets do not include it.
    Same family name + unicode-range, so it slots in only for that one character. SIL Open Font License 1.1 */
-@font-face { font-family: 'Noto Sans'; font-style: normal; font-display: block; font-weight: 400 700; src: url('../fonts/noto-sans-dotted-circle.woff2') format('woff2'); unicode-range: U+25CC; }
+/* Noto Sans, self-hosted as ONE file per weight. It must not be split into
+   subset files (as Google Fonts does): a superscript or titlo can only be placed
+   over its letter when both come from the same font file.
+   Contents: Latin incl. Romanian ș ț, all Cyrillic incl. Extended-A/B/C,
+   all combining marks, the dotted circle ◌. SIL Open Font License (fonts/OFL.txt). */
+@font-face { font-family: 'Noto Sans'; font-style: normal; font-display: block; font-weight: 400 500; src: url('../fonts/noto-sans-400.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Sans'; font-style: normal; font-display: block; font-weight: 600 700; src: url('../fonts/noto-sans-700.woff2') format('woff2'); }
 
 /* Layout: one-screen tool. Writing surface fills the top half; a docked key deck holds three labelled rows below. */
 :root {
