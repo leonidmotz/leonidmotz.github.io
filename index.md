@@ -52,6 +52,7 @@ world’s languages and the people studying them, hosted by linguist and radio j
 
 ### Podcast Hosting
 
+-  RECET _Transformative Podcast_, Episode 85 (2026) “South Eastern Europe as a Laboratory of Modern Warfare” with Dr. Jovo Miladinović (University of Konstanz), [listen](https://www.recet.at/podcast/detail/episode-85-laboratory-of-modern-warfare)
 -  RECET _Transformative Podcast_, Episode 70 (2025) “The disputed Austro-Hungarian Border” with Prof. Katharina Tyran (University of Helsinki) and Prof. Hannes Grandits (HU Berlin), [listen](https://www.recet.at/podcast/detail/episode-70-the-disputed-austro-hungarian-border)
 -  RECET _Transformative Podcast_, Episode 59 (2025) “South Slavic Languages and Vienna’s Linguistic Landscape” with Prof. Katharina Tyran (University of Helsinki), [listen](https://www.recet.at/podcast/detail/episode-59-south-slavic-languages-and-viennas-linguistic-landscape)
 -  RECET _Transformative Podcast_, Episode 37 (2023) “Minority Languages in Russia” with Dr. Jeremy Bradley (University of Vienna), [listen](https://www.recet.at/podcast/detail/episode-37-minority-languages-in-russia)
